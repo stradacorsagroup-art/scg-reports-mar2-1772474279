@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>ECH Sweep Review UI</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2b;--text:#e8eefc;--muted:#8fa1c7;--line:#273352;--good:#3ddc97;--chip:#1b2742}
+    *{box-sizing:border-box} body{margin:0;background:linear-gradient(180deg,#0b1020,#080d1a);color:var(--text);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+    .wrap{max-width:1200px;margin:0 auto;padding:22px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);font-size:13px;margin-top:6px}
+    .nav a{color:#c9d8ff;text-decoration:none;background:var(--chip);padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-left:8px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+    .kpi{font-size:32px;font-weight:800}.ok{color:var(--good)} .muted{color:var(--muted)}
+    table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    th,td{padding:10px 8px;border-bottom:1px solid #1f2944;text-align:left;font-size:13px}
+    th{background:#111a31;color:#cad7fa}
+    .chip{display:inline-block;background:#10271f;color:#7ef1ba;border:1px solid #2b7158;padding:2px 8px;border-radius:999px;font-size:11px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Exotic Car Hacks — Sweep Review</h1>
+      <div class="sub">Updated: 2026-03-02 00:01:06 EST · Authenticated page-level sweep complete</div>
+    </div>
+    <div class="nav">
+      <a href="./MARKET_SCAN_UI.html">Market Scan UI</a>
+      <a href="./ECH_UI.html">ECH Review UI</a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="muted">Core Training</div><div class="kpi ok">100%</div><div>28/28 pages processed</div></div>
+    <div class="card"><div class="muted">Deal Finder</div><div class="kpi ok">100%</div><div>18/18 pages processed</div></div>
+    <div class="card"><div class="muted">Total Coverage</div><div class="kpi ok">46/46</div><div>All targeted pages reviewed</div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:12px">
+    <h3 style="margin:0 0 8px 0">Completion Checks</h3>
+    <div><span class="chip">Complete</span> Core training checklist validated</div>
+    <div style="margin-top:6px"><span class="chip">Complete</span> Deal Finder module access + metadata captured</div>
+  </div>
+
+  <table>
+    <thead><tr><th>Lesson</th><th>Video ID</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Introduction</td><td>916924298</td><td>✅</td></tr>
+      <tr><td>Rolls Royce Wraith (Gen 1)</td><td>916924635</td><td>✅</td></tr>
+      <tr><td>Rolls Royce Wraith (Gen 2)</td><td>916924724</td><td>✅</td></tr>
+      <tr><td>McLaren 570S</td><td>916923476</td><td>✅</td></tr>
+      <tr><td>McLaren 720S</td><td>938067607</td><td>✅</td></tr>
+      <tr><td>Acura NSX</td><td>916923689</td><td>✅</td></tr>
+      <tr><td>Lamborghini Aventador</td><td>916924458</td><td>✅</td></tr>
+      <tr><td>Lamborghini Huracan</td><td>916924528</td><td>✅</td></tr>
+      <tr><td>Aston Martin Vantage</td><td>916923297</td><td>✅</td></tr>
+      <tr><td>Porsche 911 Turbo (991)</td><td>916922802</td><td>✅</td></tr>
+      <tr><td>Audi R8 V10</td><td>916922659</td><td>✅</td></tr>
+      <tr><td>Cars Between $50k-$100k</td><td>1021865916</td><td>✅</td></tr>
+      <tr><td>Cars Between $100k+</td><td>1021865723</td><td>✅</td></tr>
+      <tr><td>Luxury Cars</td><td>1035389391</td><td>✅</td></tr>
+      <tr><td>Luxury SUVs</td><td>1045784806</td><td>✅</td></tr>
+      <tr><td>Best Search Queries For Finding Hacks</td><td>1097633789</td><td>✅</td></tr>
+      <tr><td>eBay Motor Gems</td><td>916923878</td><td>✅</td></tr>
+      <tr><td>Conclusion</td><td>916924103</td><td>✅</td></tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>
